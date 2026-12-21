@@ -1,0 +1,7 @@
+{
+  "name": "spendlens-frontend",
+  "private": true,
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
